@@ -1,0 +1,56 @@
+{
+    "model_type": "XGBClassifier (Cost-Sensitive)",
+    "evaluation_metrics": {
+        "auprc": 0.7412,
+        "roc_auc": 0.9689
+    },
+    "decision_thresholds": {
+        "default_probability": 0.5,
+        "peak_f1_threshold": 0.9892,
+        "cost_minimizing_threshold": 0.5665
+    },
+    "business_loss_parameters": {
+        "false_negative_cost_usd": 250.0,
+        "false_positive_cost_usd": 10.0,
+        "estimated_savings_vs_default_usd": 260.0
+    },
+    "feature_schema": {
+        "total_features": 30,
+        "feature_names": [
+            "Time",
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5",
+            "V6",
+            "V7",
+            "V8",
+            "V9",
+            "V10",
+            "V11",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V17",
+            "V18",
+            "V19",
+            "V20",
+            "V21",
+            "V22",
+            "V23",
+            "V24",
+            "V25",
+            "V26",
+            "V27",
+            "V28",
+            "Amount"
+        ],
+        "scaled_columns": [
+            "Time",
+            "Amount"
+        ]
+    }
+}
